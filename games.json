@@ -219,6 +219,41 @@
           "crc32": "a459e886"
         }
       ]
+    },
+    {
+      "slug": "boundless-black-2",
+      "title": "Boundless Black 2",
+      "platform": "NDS",
+      "engine": "US Black 2 (v1.0.4)",
+      "emulator": "melonDS 1.1",
+      "rom_sha1": "b0e81c3f590ffb36f663549495adb3f00d22dd2c",
+      "codes": [
+        "Any item ×999",
+        "Max money & BP",
+        "Shiny",
+        "Perfect IVs",
+        "Species",
+        "Nature",
+        "Gender",
+        "Ability (hidden too)",
+        "Wild, one-off battles or gifts",
+        "No random encounters",
+        "Catch on the first ball",
+        "TM codes",
+        "Party editor: IVs, EVs, any ability, nature, shiny & more",
+        "EXP boost",
+        "Fast eggs",
+        "Fill the Pokédex"
+      ],
+      "lookups": [
+        "Items & where to find them",
+        "Species & learnsets",
+        "Moves",
+        "Abilities",
+        "Encounter map"
+      ],
+      "updated": "2026-11-29",
+      "rom_crc32": "22c7214c"
     }
   ]
 }
