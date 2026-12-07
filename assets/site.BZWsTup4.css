@@ -764,6 +764,10 @@ li.evo-rail + .evo-fork > .evo > li.evo-path:first-child::before{border-color:va
 .tb-gamerow{display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px}
 .tb-gamerow select{flex:0 1 380px; min-width:0; font:inherit; font-size:15px; padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:var(--surface); color:var(--ink)}
 .tb-gamerow select:focus-visible{outline:2px solid var(--accent); outline-offset:1px}
+.tb-verpick{display:flex; flex-direction:column; gap:6px; min-width:0}
+.tb-verpick[hidden]{display:none}
+.tb-verpick select{max-width:380px; font:inherit; font-size:15px; padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:var(--surface); color:var(--ink)}
+.tb-verpick select:focus-visible{outline:2px solid var(--accent); outline-offset:1px}
 .tb-guide{font-weight:700; font-size:14px; text-decoration:none}
 .tb-guide:hover{text-decoration:underline}
 .tb-options{display:flex; flex-wrap:wrap; align-items:center; gap:10px 22px}
