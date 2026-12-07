@@ -1085,4 +1085,45 @@ li.evo-rail + .evo-fork > .evo > li.evo-path:first-child::before{border-color:va
 @media (max-width:600px){
   .tb-mrname{font-size:14px}
 }
+
+/* ---------- held items and team roles (opt-in: a team file with boosts / roles; Boundless Black 2 first) ---------- */
+/* the ability and the item side by side in the ability row, their effect lines together in the next */
+.tb-slot > .tb-abit{grid-row:4; display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:8px; margin-bottom:10px; container-type:inline-size}
+.tb-slot > .tb-fxs{grid-row:5; display:flex; flex-direction:column; gap:4px; margin-bottom:10px}
+.tb-fxs .tb-fx{margin:0}
+.tb-item select{font:inherit; font-size:14px; padding:8px 10px; border-radius:8px; border:1px solid var(--line); background:var(--surface); color:var(--ink); min-width:0; text-overflow:ellipsis}
+@container (max-width:230px){ .tb-abit{grid-template-columns:minmax(0, 1fr)} }
+@media (max-width:640px){
+  .tb-slot > .tb-abit{grid-template-columns:minmax(0, 1fr); gap:6px; margin-bottom:8px}
+  .tb-slot > .tb-fxs{margin-bottom:8px}
+  .tb-item select{font-size:13px; padding:7px 6px}
+}
+/* a move's power with its item, ability and field counted (title: each of them) */
+.tb-pwb{font-weight:700; color:var(--ink); text-decoration:underline dotted; text-underline-offset:2px}
+.tb-pwb.cond{font-weight:inherit}
+.tb-mrb.tb-boost{font-weight:500}
+.tb-mrb.tb-role{color:var(--ink)}
+/* item suggestions, under the move suggestions */
+.tb-irec-box{margin-top:18px}
+.tb-irh{font:600 16px/1.3 var(--f-display); margin:0 0 10px}
+.tb-iwhere{font-size:12.5px; color:var(--muted); gap:4px 8px}
+.tb-ion{font-size:13px; font-weight:600; color:var(--muted)}
+/* team roles */
+.tb-roles{list-style:none; margin:0 0 14px; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap:8px}
+.tb-roler{display:grid; grid-template-columns:minmax(120px, 34%) minmax(0, 1fr); gap:10px; align-items:baseline; padding:8px 12px;
+  border:1px solid var(--line); border-radius:10px; background:var(--surface); font-size:14px}
+.tb-roler.miss{border-style:dashed; background:none}
+.tb-rolek{font-weight:600; display:flex; gap:6px; align-items:baseline}
+.tb-rolemark{display:inline-block; width:1em; text-align:center; color:var(--muted)}
+.tb-roler.ok .tb-rolemark{color:var(--ok)}
+.tb-rolev{display:flex; flex-wrap:wrap; gap:4px 12px; min-width:0}
+.tb-rolewho small, .tb-rolecan small{color:var(--muted)}
+.tb-rolecould{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px}
+.tb-rolecan{display:inline-flex; flex-wrap:wrap; gap:4px; align-items:baseline}
+.tb-roleadd{font:inherit; font-size:12.5px; padding:2px 8px; border-radius:999px; border:1px solid var(--line); background:var(--surface); color:var(--ink); cursor:pointer}
+.tb-roleadd:hover{border-color:var(--accent)}
+.tb-roleadd:focus-visible{outline:2px solid var(--accent); outline-offset:1px}
+.tb-rolenotes p{margin:0}
+@media (max-width:420px){ .tb-roler{grid-template-columns:minmax(0, 1fr); gap:4px} }
+.tb-rolenotes{display:flex; flex-direction:column; gap:6px; font-size:14px}
 /* the team builder page, and the site bar's link to it */
