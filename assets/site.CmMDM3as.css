@@ -398,6 +398,22 @@ td.acts .copy.lsb{border-style:dashed}
 .atable tr.mhl td{background:var(--accent-soft)}
 .asp, .abl{color:inherit; text-decoration:underline dotted; text-underline-offset:3px}
 .asp:hover, .asp:focus-visible, .abl:hover, .abl:focus-visible{color:var(--accent); text-decoration-style:solid}
+/* ---------- the moves an ability affects / the abilities that affect a move (client/widgets/ability-moves.ts; only on
+   a game that opts in: AbilityList / MoveList with `affects`) ---------- */
+#mtable.mtable-ab{min-width:820px}
+#atable.atable-mv{min-width:760px}
+.amv{display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px 22px; padding:4px 0}
+.amvgrp{display:flex; flex-direction:column; gap:6px; min-width:0}
+.amvgrp h4{margin:0}
+.amveff{margin:0; font-size:14px; font-weight:600}
+.amvhow{font-size:12px}
+.amvlist{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:4px 12px; font-size:14px}
+.amvx{border-left:3px solid var(--tc, var(--line)); padding-left:7px; font-weight:500; color:var(--muted); cursor:help}
+.amvfold summary{cursor:pointer; font-size:13px; color:var(--accent); margin-bottom:6px}
+.abilist{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:4px; font-size:14px}
+.abilist small{font-size:12px}
+td.amvc .copy{white-space:nowrap}
+tr.amvrow .amv{position:sticky; left:0; max-width:calc(100vw - 72px)}
 /* moves tab, TM table, type dots, learnsets, move tooltip */
 /* Phones and tablets: the tabs stay on one row that scrolls sideways, instead of wrapping into more rows.
    The padding keeps the selected tab's extension (margin-bottom:-9px) inside the scroll box. */
