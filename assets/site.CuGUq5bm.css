@@ -776,6 +776,8 @@ li.evo-rail + .evo-fork > .evo > li.evo-path:first-child::before{border-color:va
 .tb-headrow{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px}
 .tb-acts{display:flex; flex-wrap:wrap; gap:8px}
 .tb-acts .copy:disabled{opacity:.45; cursor:default}
+.tb-chks{display:flex; flex-wrap:wrap; gap:6px 16px}
+.tb-chk[hidden]{display:none}
 .tb-chk{display:flex; gap:6px; align-items:center; font-weight:600; font-size:14px; cursor:pointer}
 
 /* the six slots */
@@ -876,6 +878,11 @@ li.evo-rail + .evo-fork > .evo > li.evo-path:first-child::before{border-color:va
 /* changed by the Pokémon's ability: a dotted ring */
 .tb-table td.ab span, .tb-key.ab span{outline:2px dotted var(--accent); outline-offset:2px}
 .tb-table td.ab{cursor:help}
+/* changed by its held item (Air Balloon, a resist berry): a dashed ring, both rings for both */
+.tb-table td.it span, .tb-key.it span{outline:2px dashed var(--accent); outline-offset:2px}
+.tb-table td.ab.it span{box-shadow:0 0 0 5px var(--surface), 0 0 0 7px var(--accent)}
+.tb-table td.it{cursor:help}
+.tb-key.it{margin:0 4px}
 /* the totals: stronger the more team members */
 .tb-table td.tb-w, .tb-table td.tb-r{font-weight:700; font-family:var(--f-mono)}
 .tb-table td.tb-w{border-left:2px solid var(--line)}
@@ -904,7 +911,7 @@ li.evo-rail + .evo-fork > .evo > li.evo-path:first-child::before{border-color:va
   .tb-mon.nopic .tb-disc{margin-bottom:5px}
   .tb-table td span{min-width:0; padding:2px 4px; border-radius:6px}
   .c0 span{font-size:12px; padding:2px 4px}
-  .tb-table td.ab span{outline-offset:1px}
+  .tb-table td.ab span, .tb-table td.it span{outline-offset:1px}
   .tb-long{display:none} .tb-short{display:inline}
   .tb-table tfoot th{padding-left:6px; font-size:10px; letter-spacing:.04em}
   .tb-table tfoot td span{font-size:12px}
