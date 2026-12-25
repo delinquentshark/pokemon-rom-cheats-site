@@ -194,7 +194,10 @@
         "No random encounters",
         "Catch on the first ball",
         "TM codes (tutors too)",
-        "Party editor (1.0.26): IVs, EVs, any ability, nature, shiny & more", "EXP boost (1.0.26)", "Fast eggs (1.0.26)", "Fill the Pokédex (1.0.26)"
+        "Party editor (1.0.26): IVs, EVs, any ability, nature, shiny & more",
+        "EXP boost (1.0.26)",
+        "Fast eggs (1.0.26)",
+        "Fill the Pokédex (1.0.26)"
       ],
       "lookups": [
         "Items & where to find them",
@@ -254,6 +257,43 @@
       ],
       "updated": "2026-11-29",
       "rom_crc32": "22c7214c"
+    },
+    {
+      "slug": "firered-reignited",
+      "title": "FireRed Reignited",
+      "platform": "GBA",
+      "engine": "pokefirered decomp hack",
+      "emulator": "mGBA 0.10.5",
+      "rom_sha1": "b7d14d9f01a3a6ba502a9927c61dd0ccca1e469b",
+      "codes": [
+        "Any item ×999",
+        "Max money & coins",
+        "Shiny",
+        "Perfect IVs",
+        "Species",
+        "Nature",
+        "Gender",
+        "Ability",
+        "Wild, one-off battles or gifts",
+        "No random encounters",
+        "Catch on the first ball",
+        "TM codes",
+        "Party editor: IVs, EVs, any ability, nature, gender, shiny & more",
+        "EXP boost",
+        "Fast eggs",
+        "Held items come back",
+        "Fill the Pokédex",
+        "Patch: physical/special split by move"
+      ],
+      "lookups": [
+        "Items & where to find them",
+        "Species & learnsets",
+        "Moves",
+        "Abilities",
+        "Encounter map"
+      ],
+      "updated": "2026-12-25",
+      "rom_crc32": "84236598"
     }
   ]
 }
